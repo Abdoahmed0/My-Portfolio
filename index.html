@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MY Portfolio</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" 
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="./Css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./Images/logo.png" alt="My Logo">
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+      </ul>
+
+      <div class="hire-btn">
+        <a href="#contact" class="btn">Hire Me</a>
+      </div>
+    </nav>
+  </header>
+
+<section class="home" id="home">
+  <div class="home-content">
+    <h1>I'm <span>Abdelrahman Ahmed</span></h1>
+    <h3>Front-End Developer & Graphic Designer</h3>
+
+    <div class="btn-box">
+      <a href="#contact" class="btn hire">Hire Me</a>
+      <a href="./CV/My-CV.pdf" class="btn download" download>Download CV</a>
+    </div>
+  </div>
+
+  <div class="home-img">
+    <img src="./Images/My-Photo.png" alt="Abdelrahman Ahmed">
+  </div>
+</section>
+
+<section class="services" id="services">
+  <h2 class="heading">My <span>Services</span></h2>
+
+  <div class="services-container">
+    <div class="service-box">
+      <i class="fa-solid fa-code"></i>
+      <h3>Front-End Development</h3>
+      <p>Building modern, responsive, and interactive websites using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="service-box">
+      <i class="fa-solid fa-paintbrush"></i>
+      <h3>Graphic Design</h3>
+      <p>Creating logos, branding, and social media designs that make your business stand out.</p>
+    </div>
+
+    <div class="service-box">
+      <i class="fa-solid fa-video"></i>
+      <h3>Video Editing</h3>
+      <p>I edit engaging and professional videos using smooth transitions, effects, and storytelling to grab attention.</p>
+    </div>
+  </div>
+</section>
+
+  <section id="about" class="about-section">
+    <div class="about-head">
+      <h2>About Me</h2>
+      <h3>Front-End Developer</h3>
+    </div>
+  <div class="about-container">
+    <div class="about-image">
+      <img src="./Images/My-Photo.png" alt="Your Photo">
+    </div>
+    <div class="about-content">
+      <p>
+       I'm a Front-End Developer who enjoys building modern and responsive websites. 
+  I focus on writing clean code, creating smooth user experiences, 
+  and always learning new technologies to improve my skills and deliver the best results.
+      </p>
+      <div class="hire-btn">
+        <a href="#contact" class="btn">Hire Me</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>My Portfolio</h2>
+  <div class="portfolio-container">
+
+    <div class="portfolio-card">
+      <img src="./Images/image-coffee.jpg" alt="Project 1">
+      <h3>Coffee Shop Website</h3>
+      <p>A modern landing page for a coffee shop with elegant UI and responsive design.</p>
+       <a href="./Coffee project/index.html" class="btn" target="_blank">View Project</a>
+    </div>
+
+    <div class="portfolio-card">
+      <img src="./Images/image-dashboard.jpeg" alt="Project 2">
+      <h3>Dashboard Design</h3>
+      <p>Interactive admin dashboard with charts and responsive layout.</p>
+       <a href="./dashboard/index.html" class="btn" target="_blank">View Project</a>
+    </div>
+
+    <div class="portfolio-card">
+      <img src="./Images/image-regestration.jpg" alt="Project 3">
+      <h3>Registration Form</h3>
+      <p>A clean and user-friendly registration form built using HTML, CSS, and JavaScript.</p>
+     <a href="./Registration Form/index.html" class="btn" target="_blank">View Project</a>
+    </div>
+
+  </div>
+</section>
+
+  <section id="contact">
+  <h2>Contact Me</h2>
+  <p>If you’d like to discuss a project or just say hi, feel free to send me a message!</p>
+
+  <form class="contact-form">
+    <div class="form-group">
+      <input type="text" name="name" placeholder="Your Name" required>
+    </div>
+
+    <div class="form-group">
+      <input type="email" name="email" placeholder="Your Email" required>
+    </div>
+
+    <div class="form-group">
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    </div>
+
+    <button type="submit" class="btn">Send Message</button>
+  </form>
+</section>
+  <footer>
+    <p>© 2025 Abdelrahman Ahmed | جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
